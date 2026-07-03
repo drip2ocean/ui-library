@@ -1,11 +1,29 @@
+<template>
+  <button :class="[ns.b(), ns.m(type), ns.is('round', round)]">
+    <span><slot v-if="$slots.default"></slot></span>
+  </button>
+</template>
+
+<script setup>
+import { useNamespace } from '@ui-library/hook/use-namespace/index.js'
+
+const ns = useNamespace("button")
+
+const props = defineProps({
+  type: {
+    type: String,
+    default: 'default',
+  },
+  round: Boolean,
+})
+
+</script>
+
 <script>
 export default {
-  name: 'a-button'
+  name: 'a-button',
 }
 </script>
 
-<template>
-  <button>这是一个测试button</button>
-</template>
 
 <style scoped></style>

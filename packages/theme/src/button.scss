@@ -1,0 +1,81 @@
+.a-button {
+  display: inline-block;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  min-width: 80px;
+  padding: 0 16px;
+  background-color: #fff;
+  border-radius: 12px;
+  border: 2px solid #e3e5f1;
+  box-sizing: border-box;
+  line-height: 1;
+  color: #4e5158;
+  text-align: center;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: .3s;
+  outline: none;
+  cursor: pointer;
+  vertical-align: middle;
+  span {
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+  }
+  &.is-round {
+    border-radius: 100px;
+  }
+}
+
+// 默认样式
+.a-button--default {
+  background-color: #fff;
+  border-color: #e3e5f1;
+  color: #4d5059;
+  &:hover {
+    background-color: #f5f6fa;
+  }
+}
+
+// 主要
+.a-button--primary {
+  background-color: #3069ff;
+  border-color: #3069ff;
+  color: #fff;
+  &:hover {
+    background-color: #6e96ff;
+    border-color: #6e96ff;
+  }
+}
+
+// 成功
+.a-button--success {
+  background-color: #14cd70;
+  border-color: #14cd70;
+  color: #fff;
+  &:hover {
+    background-color: #5adc9b;
+    border-color: #5adc9b;
+  }
+}
+
+.a-button--warning {
+  background-color: #ffa81a;
+  border-color: #ffa81a;
+  color: #fff;
+  &:hover {
+    background-color: #ffc25e;
+    border-color: #ffc25e;
+  }
+}
+
+.a-button--error {
+  background-color: #ff4a5b;
+  border-color: #ff4a5b;
+  color: #fff;
+  &:hover {
+    background-color: #ff808c;
+    border-color: #ff808c;
+  }
+}

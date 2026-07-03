@@ -17,7 +17,10 @@
   "dependencies": {
     "@ui-library/components": "workspace:^",
     "@ui-library/hook": "workspace:^",
-    "@ui-library/utils": "workspace:^"
+    "@ui-library/theme": "workspace:^",
+    "@ui-library/utils": "workspace:^",
+    "sass": "^1.101.0",
+    "sass-loader": "^17.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -26,6 +29,7 @@
     "eslint-plugin-prettier": "^5.5.6",
     "eslint-plugin-vue": "^10.9.2",
     "globals": "^17.7.0",
-    "prettier": "^3.9.4"
+    "prettier": "^3.9.4",
+    "vitepress": "^1.6.4"
   }
 }
