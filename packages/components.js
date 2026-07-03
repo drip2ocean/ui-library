@@ -1,5 +1,3 @@
-import {AButton} from '@ui-library/components/button'
+import { AButton } from '@ui-library/components/button'
 
-export default [
-    AButton
-]
+export default [AButton]

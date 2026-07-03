@@ -1,6 +1,6 @@
 <script>
 export default {
-  name: "a-button"
+  name: 'a-button'
 }
 </script>
 
@@ -8,6 +8,4 @@ export default {
   <button>这是一个测试button</button>
 </template>
 
-<style scoped>
-
-</style>
+<style scoped></style>
