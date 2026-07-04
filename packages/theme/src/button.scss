@@ -14,7 +14,7 @@
   text-align: center;
   font-size: 14px;
   white-space: nowrap;
-  transition: .3s;
+  transition: 0.3s;
   outline: none;
   cursor: pointer;
   vertical-align: middle;
@@ -25,6 +25,21 @@
   }
   &.is-round {
     border-radius: 100px;
+  }
+  &.is-text {
+    background-color: transparent;
+    border-color: transparent;
+  }
+  &.is-link {
+    &,
+    &:hover {
+      padding: 0;
+      height: auto;
+      min-width: auto;
+      background-color: transparent;
+      border-color: transparent;
+      text-decoration: underline;
+    }
   }
 }
 
@@ -47,6 +62,28 @@
     background-color: #6e96ff;
     border-color: #6e96ff;
   }
+  &.is-disabled {
+    cursor: not-allowed;
+    &,
+    &:hover,
+    &:focus {
+      background-color: #6e96ff;
+      border-color: #6e96ff;
+    }
+  }
+  &.is-text {
+    color: #3069ff;
+    &:hover {
+      background-color: #fff6e8;
+      border-color: #fff6e8;
+    }
+  }
+  &.is-link {
+    color: #4d5059;
+    &:hover {
+      color: #767a87;
+    }
+  }
 }
 
 // 成功
@@ -58,6 +95,28 @@
     background-color: #5adc9b;
     border-color: #5adc9b;
   }
+  &.is-disabled {
+    cursor: not-allowed;
+    &,
+    &:hover,
+    &:focus {
+      background-color: #89e6b7;
+      border-color: #89e6b7;
+    }
+  }
+  &.is-text {
+    color: #14cd70;
+    &:hover {
+      background-color: #fff6e8;
+      border-color: #fff6e8;
+    }
+  }
+  &.is-link {
+    color: #4d5059;
+    &:hover {
+      color: #767a87;
+    }
+  }
 }
 
 .a-button--warning {
@@ -68,6 +127,28 @@
     background-color: #ffc25e;
     border-color: #ffc25e;
   }
+  &.is-disabled {
+    cursor: not-allowed;
+    &,
+    &:hover,
+    &:focus {
+      background-color: #ffc25e;
+      border-color: #ffc25e;
+    }
+  }
+  &.is-text {
+    color: #ffa81a;
+    &:hover {
+      background-color: #fff6e8;
+      border-color: #fff6e8;
+    }
+  }
+  &.is-link {
+    color: #4d5059;
+    &:hover {
+      color: #767a87;
+    }
+  }
 }
 
 .a-button--error {
@@ -77,5 +158,27 @@
   &:hover {
     background-color: #ff808c;
     border-color: #ff808c;
+  }
+  &.is-disabled {
+    cursor: not-allowed;
+    &,
+    &:hover,
+    &:focus {
+      background-color: #ff808c;
+      border-color: #ff808c;
+    }
+  }
+  &.is-text {
+    color: #ff4a5b;
+    &:hover {
+      background-color: #fff6e8;
+      border-color: #fff6e8;
+    }
+  }
+  &.is-link {
+    color: #ff4a5b;
+    &:hover {
+      color: #ff808c;
+    }
   }
 }
